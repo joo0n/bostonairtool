@@ -25,16 +25,3 @@ A three-step bar at the top (load, pick, review) guides first-time users. Each t
 - Exports: PNG for time series, hour of day, scatter, comparison and raw vs calibrated; CSV for readings with flags, plotted values, calendar, hourly pattern, scatter points, matched hours, colocation offsets, raw vs calibrated and the summary table
 
 `sample-test-file.csv` has problems planted on purpose (a duplicate hour, a spike, blank values, a frozen value, a stuck-at-zero run, humid hours), so you can see every flag fire.
-
-## Tested on
-The five Columbus Ave Clarity monthly exports (May 22 to Sep 30, 2024; 49,177 rows, 13 community sensors, 6 reference monitors). With PM2.5 calibrated: 916 blank readings (previously about 19,300, most from reference monitors that do not report calibrated PM2.5), 8,183 humid-air flags (previously 0), and 10 colocation periods against reference DGGXP4802, with offsets from −2.9 to +4.4 µg/m³.
-
-## Future work (needs data we don't have yet)
-| Feature | What's needed |
-| --- | --- |
-| MassDEP-format import | A sample MassDEP export file |
-| Other grantee formats (e.g. PurpleAir) | A sample file from a grantee |
-| Weather comparisons, wind and pollution roses | Wind, temperature and outdoor humidity; these columns are empty in the Columbus Ave export |
-| Official sensor names | The city's `ClaritySensorDatasourceIDandCorrespondingNames.csv` (loads straight into "Name your sensors") |
-| October and November 2024 | The two monthly files not in the shared folder |
-| Walkthrough video | To be recorded with the sample file |
