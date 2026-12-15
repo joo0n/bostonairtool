@@ -1,4 +1,4 @@
-# Boston Air Workbench
+# Boston Air Quality
 
 A free, browser-based tool for Community Clean Air Grant groups to check and graph their own air quality sensor data. Johns Hopkins University project with the City of Boston Environment Department, Fall 2026.
 
