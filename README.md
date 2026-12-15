@@ -19,8 +19,3 @@ Organized in tabs: Time series, Calendar, Hour of day, Summary stats, and QA fla
 - Built-in user guide
 
 `sample-test-file.csv` has problems planted on purpose, so you can see the quality flags work.
-
-## Put it online (GitHub Pages, free)
-1. Create a public GitHub repository and upload `index.html` to the root of the main branch.
-2. Go to Settings → Pages → Deploy from a branch → main, /(root) → Save.
-3. Open the URL shown when deployment finishes. Anyone with the link can use it.
